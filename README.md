@@ -252,4 +252,7 @@ This project was built using AI-enabled development tools (Cursor AI):
 - [ ] Add message read receipts
 - [ ] Implement message deletion
 
+      Video Link of how this project works:
+      https://drive.google.com/file/d/1D95YW4hltGHUW0M-MxfVCG_2-fzqUZth/view?usp=sharing
+
 
